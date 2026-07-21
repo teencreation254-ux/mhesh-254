@@ -1,0 +1,4 @@
+const no=document.getElementById("noBtn"),yes=document.getElementById("yesBtn");
+no.addEventListener("mouseover",move);no.addEventListener("click",e=>{e.preventDefault();move();});
+function move(){no.style.left=Math.random()*(window.innerWidth-120)+"px";no.style.top=Math.random()*(window.innerHeight-60)+"px";}
+yes.onclick=()=>{document.body.innerHTML=`<div style="font-family:Arial;text-align:center;padding:40px"><h1>Yaaay! ❤️</h1><p>You made me so happy!</p><p><strong>Select our date (2026):</strong></p><input type="date" min="2026-01-01" max="2026-12-31" id="d"><br><br><button onclick="finish()">Confirm Date</button></div>`;window.finish=()=>{let v=document.getElementById('d').value;if(!v){alert('Please choose a date.');return;}document.body.innerHTML=`<div style="font-family:Arial;text-align:center;padding:40px"><h1>🎉 It's a Date! ❤️</h1><p>Our date is <b>${v}</b>.</p><h2>I can't wait to see you.</h2><p>— Benjamin ❤️</p></div>`}}
